@@ -1,0 +1,226 @@
+/* nfsbench — Textual CSS Theme */
+
+Screen {
+    background: $surface;
+}
+
+#header-bar {
+    dock: top;
+    height: 3;
+    background: #1a1b2e;
+    color: #c0caf5;
+    padding: 0 2;
+    content-align: center middle;
+}
+
+#header-title {
+    text-style: bold;
+    color: #7aa2f7;
+    width: 100%;
+    content-align: center middle;
+    height: 3;
+}
+
+#mount-info {
+    height: auto;
+    max-height: 6;
+    background: #1e1e2e;
+    color: #a9b1d6;
+    padding: 1 2;
+    margin: 0 1;
+    border: tall #313244;
+}
+
+#mount-info .label {
+    color: #585b70;
+}
+
+#warnings-container {
+    height: auto;
+    max-height: 4;
+    margin: 0 1;
+    padding: 0 2;
+}
+
+.warning-text {
+    color: #f9e2af;
+}
+
+.info-text {
+    color: #89b4fa;
+}
+
+#mode-buttons {
+    height: 3;
+    margin: 1 1 0 1;
+    padding: 0 1;
+    layout: horizontal;
+    align: center middle;
+}
+
+#mode-buttons Button {
+    margin: 0 1;
+    min-width: 16;
+}
+
+#mode-buttons Button.active {
+    background: #7aa2f7;
+    color: #1a1b2e;
+    text-style: bold;
+}
+
+#mode-buttons Button:hover {
+    background: #3b3e52;
+}
+
+#progress-container {
+    height: auto;
+    max-height: 12;
+    margin: 1;
+    padding: 1 2;
+    border: tall #313244;
+    background: #1e1e2e;
+}
+
+#progress-title {
+    text-style: bold;
+    color: #c0caf5;
+    padding-bottom: 1;
+}
+
+ProgressBar {
+    padding: 0 1;
+}
+
+ProgressBar Bar {
+    color: #7aa2f7;
+}
+
+ProgressBar Bar.-complete {
+    color: #9ece6a;
+}
+
+#progress-status {
+    color: #585b70;
+    padding-top: 1;
+    height: 1;
+}
+
+#results-container {
+    margin: 1;
+    padding: 1;
+    border: tall #313244;
+    background: #1e1e2e;
+    height: 1fr;
+}
+
+#results-title {
+    text-style: bold;
+    color: #c0caf5;
+    padding: 0 1 1 1;
+}
+
+#results-table {
+    height: 1fr;
+}
+
+DataTable {
+    height: 1fr;
+}
+
+DataTable > .datatable--header {
+    background: #1a1b2e;
+    color: #7aa2f7;
+    text-style: bold;
+}
+
+DataTable > .datatable--cursor {
+    background: #292e42;
+    color: #c0caf5;
+}
+
+DataTable > .datatable--even-row {
+    background: #1e1e2e;
+}
+
+DataTable > .datatable--odd-row {
+    background: #232433;
+}
+
+#footer-bar {
+    dock: bottom;
+    height: 1;
+    background: #1a1b2e;
+    color: #585b70;
+    padding: 0 2;
+    layout: horizontal;
+}
+
+.footer-key {
+    color: #7aa2f7;
+    text-style: bold;
+    padding: 0 1 0 0;
+}
+
+.footer-desc {
+    color: #585b70;
+    padding: 0 2 0 0;
+}
+
+/* Latency details panel */
+#detail-panel {
+    height: auto;
+    max-height: 8;
+    margin: 0 1;
+    padding: 1 2;
+    border: tall #313244;
+    background: #232433;
+    display: none;
+}
+
+#detail-panel.visible {
+    display: block;
+}
+
+#detail-title {
+    text-style: bold;
+    color: #bb9af7;
+}
+
+/* Rating colors */
+.rating-1 { color: #f7768e; }
+.rating-2 { color: #ff9e64; }
+.rating-3 { color: #e0af68; }
+.rating-4 { color: #9ece6a; }
+.rating-5 { color: #73daca; }
+
+/* Status indicator */
+#status-indicator {
+    height: 1;
+    margin: 0 1;
+    padding: 0 2;
+    color: #585b70;
+}
+
+.running {
+    color: #7aa2f7;
+}
+
+.complete {
+    color: #9ece6a;
+}
+
+/* Export dialog */
+#export-dialog {
+    align: center middle;
+    width: 50;
+    height: auto;
+    max-height: 16;
+    padding: 2;
+    background: #1e1e2e;
+    border: tall #7aa2f7;
+}
+
+#export-dialog Button {
+    margin: 1 1 0 0;
+}
